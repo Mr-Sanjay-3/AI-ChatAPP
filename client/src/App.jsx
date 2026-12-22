@@ -217,12 +217,6 @@ function App() {
           ) : (
             <div className="flex flex-1 flex-col items-center justify-center px-6 pb-4">
               <FluidRing />
-              <p className="mt-1 text-[14px] text-[#7a7a80]">
-                Signed in as{" "}
-                <span className="font-medium text-[#1d1d1f]">
-                  {user.username}
-                </span>
-              </p>
             </div>
           )}
         </main>
